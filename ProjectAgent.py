@@ -217,6 +217,6 @@ class App(ctk.CTk):
         )
 
 
-if __name__ == "__main__":
-    app = App()
-    app.mainloop()
+# if __name__ == "__main__":
+#     app = App()
+#     app.mainloop()
